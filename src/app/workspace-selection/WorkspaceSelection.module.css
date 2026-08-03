@@ -1,0 +1,145 @@
+.container {
+  min-height: 100vh;
+  background-color: #F8F9FA;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: var(--spacing-4) var(--spacing-6);
+  background: white;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.logoArea {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-6);
+}
+
+.titleArea {
+  text-align: center;
+  margin-bottom: var(--spacing-6);
+}
+
+.titleArea h1 {
+  font-size: 2rem;
+  color: var(--text-main);
+  margin-bottom: var(--spacing-2);
+}
+
+.titleArea p {
+  color: var(--text-muted);
+  font-size: 1.125rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-4);
+  max-width: 800px;
+  width: 100%;
+  margin-bottom: var(--spacing-6);
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-4);
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  position: relative;
+}
+
+.card:hover {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.cardSelected {
+  border-color: var(--primary);
+  background-color: rgba(0, 101, 87, 0.02);
+  box-shadow: 0 0 0 2px var(--primary);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(0, 101, 87, 0.1);
+  color: var(--primary);
+}
+
+.cardDesc {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.checkIcon {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  color: var(--primary);
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+}
+
+.continueBtn {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 14px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.continueBtn:hover {
+  background-color: #005045;
+}
+
+.continueBtn:disabled {
+  background-color: var(--border-color);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

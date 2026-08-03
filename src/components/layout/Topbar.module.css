@@ -1,0 +1,99 @@
+.topbar {
+  height: 64px;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--spacing-4);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: var(--spacing-1) var(--spacing-2);
+  width: 300px;
+}
+
+.searchInput {
+  border: none;
+  background: none;
+  outline: none;
+  width: 100%;
+  margin-left: var(--spacing-1);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.iconBtn {
+  color: var(--text-muted);
+  padding: var(--spacing-1);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.iconBtn:hover {
+  background-color: var(--bg-color);
+  color: var(--primary);
+}
+
+.roleSwitcherBtn {
+  display: flex;
+  align-items: center;
+  padding: var(--spacing-1) var(--spacing-2);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background-color: var(--surface);
+  margin-right: var(--spacing-2);
+}
+
+.roleSwitcherBtn:hover {
+  background-color: var(--bg-color);
+}
+
+.roleDropdown {
+  position: absolute;
+  top: calc(100% + var(--spacing-1));
+  right: var(--spacing-5);
+  width: 220px;
+  background-color: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+  overflow: hidden;
+}
+
+.roleOption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-2);
+  font-size: 0.875rem;
+  color: var(--text-main);
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+.roleOption:last-child {
+  border-bottom: none;
+}
+.roleOption:hover {
+  background-color: var(--bg-color);
+}
+.roleOptionActive {
+  background-color: var(--primary-light);
+  font-weight: 500;
+}
